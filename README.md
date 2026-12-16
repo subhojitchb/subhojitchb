@@ -1,211 +1,293 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,45:111C35,100:2563EB&height=230&section=header&text=SUBHOJIT%20CHAKRABORTY&fontSize=42&fontColor=F8FAFC&fontAlignY=36&desc=PRODUCT%20BUILDER%20%E2%80%A2%20DEVELOPER%20%E2%80%A2%20CURIOUS%20BY%20DEFAULT&descAlignY=57&descSize=13&animation=fadeIn" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080F29,45:172C69,100:5939B8&text=SUBHOJIT%20CHAKRABORTY&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20WHAT%20I%20IMAGINE.&descAlignY=59&descSize=15&animation=fadeIn" />
 
 <br/>
 
-<a href="https://www.linkedin.com/in/subhojitchb/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/subhojitchb"><img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=60A5FA&center=true&vCenter=true&width=760&lines=I+turn+curiosity+into+working+software.;From+rough+ideas+to+deployed+products.;Exploring+IoT+%7C+Cybersecurity+%7C+Blockchain.;Build.+Break.+Learn.+Ship.+Repeat." alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=8B9FFF&center=true&vCenter=true&width=600&lines=Developer+%7C+Builder+%7C+Explorer;IoT+%E2%80%A2+Cybersecurity+%E2%80%A2+Blockchain;Ideas+are+only+the+beginning." />
 
 </div>
 
----
-
-## `whoami`
-
-I'm **Subhojit**, a B.Tech student and aspiring product-focused software developer based in India.
-
-I like working at the intersection of **software, connected systems, and useful ideas**. I enjoy taking a problem, shaping it into a product, building the experience, connecting the data layer, and getting it into the hands of real people.
-
-I'm currently studying **IoT, Cybersecurity, and Blockchain Technology**, while sharpening my skills through hands-on projects.
-
-```text
- curiosity
-    ↓
-  explore
-    ↓
-  prototype
-    ↓
-  build → test → improve
-    ↓
-  ship something useful
-```
-
-> I don't want to just collect technologies. I want to build things that give them a reason to exist.
-
----
-
-## `what_i_work_on`
+<br/>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" bgcolor="#101A3A" width="65%">
 
-### 🌐 Product & Web Development
+<h3>✦ THE PERSON BEHIND THE CODE</h3>
 
-Building responsive web apps, dashboards, CRUD workflows, authentication flows, and full-stack foundations.
+I'm **Subhojit**, a B.Tech student, developer and aspiring entrepreneur from India.
+
+I enjoy transforming raw ideas into functional products. My interests span software engineering, connected systems, emerging technologies and product design.
+
+Currently exploring the intersection of **technology, creativity and real-world problem solving.**
+
+<br/>
+
+`CURIOUS BY NATURE. BUILT TO EXPERIMENT.`
 
 </td>
-<td width="50%" valign="top">
+<td bgcolor="#17265B" width="35%" align="center">
 
-### 📱 Mobile & PWAs
+<h3>⌘ CURRENTLY</h3>
 
-Exploring mobile-first experiences, installable web apps, device capabilities, and practical user workflows.
+**Learning**
+
+IoT / Cybersecurity
+
+**Building**
+
+Digital Products
+
+**Exploring**
+
+AI / Product Design
+
+**Mindset**
+
+Always Experimenting
 
 </td>
 </tr>
+
 <tr>
-<td width="50%" valign="top">
+<td bgcolor="#202B65" align="center">
 
-### 📡 IoT & Connected Systems
-
-Learning how devices communicate through sensors, Bluetooth Low Energy, and real-world data flows.
+<h2>🌐</h2>
+<h3>WEB DEVELOPMENT</h3>
+<p>Interfaces, applications, dashboards and full-stack systems.</p>
 
 </td>
-<td width="50%" valign="top">
+<td bgcolor="#332A79" align="center">
 
-### 🔐 Security-minded Engineering
+<h2>📡</h2>
+<h3>CONNECTED SYSTEMS</h3>
+<p>IoT, BLE, sensors and hardware-software integration.</p>
 
-Interested in application security, access control, database policies, and building with safer defaults.
+</td>
+<td bgcolor="#252E70" align="center">
+
+<h2>🔐</h2>
+<h3>CYBERSECURITY</h3>
+<p>Application security, access control and safer architecture.</p>
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## `selected_builds`
+## ✦ THE PROJECT UNIVERSE
 
-A few projects from the workshop. Some are live, some are evolving, and some are experiments that taught me something useful.
+*Different ideas. Different problems. One goal: build something useful.*
 
-### 🧭 ClientFlow
-**A CRM foundation for teams and businesses**
+<table>
+<tr>
+<td colspan="2" bgcolor="#17265B">
 
-A multi-tenant CRM project focused on organisations, role-based access, client management, authentication, and a structured Supabase data layer.
+<h3>🧭 CLIENTFLOW</h3>
 
-`JavaScript` `Supabase` `PostgreSQL` `RLS` `PWA` `Vercel`
+**Building better relationships between businesses and their clients.**
 
-<a href="https://clientflowing.vercel.app/"><img src="https://img.shields.io/badge/Explore-ClientFlow-2563EB?style=flat-square&logo=vercel&logoColor=white" /></a>
+A CRM platform with organisation management, role-based permissions, client management and a structured database architecture.
 
-### 🩺 HealthGuard Lite
-**Health monitoring & emergency response**
+`SUPABASE` `POSTGRESQL` `JAVASCRIPT` `PWA`
 
-A mobile-first health monitoring project exploring camera-based pulse estimation, motion-based step tracking, emergency workflows, and backend-connected data.
+<a href="https://clientflowing.vercel.app/">↗ EXPLORE CLIENTFLOW</a>
 
-`HTML` `CSS` `JavaScript` `Python` `Flask` `PostgreSQL` `PWA`
+</td>
+</tr>
+<tr>
+<td bgcolor="#242D70" width="50%">
 
-<a href="https://healthguard-lite-2-1.vercel.app/"><img src="https://img.shields.io/badge/Explore-HealthGuard-0D9488?style=flat-square&logo=vercel&logoColor=white" /></a>
+<h3>🩺 HEALTHGUARD LITE</h3>
 
-### 💰 LifeFlow
-**Personal finance & routine intelligence**
+Health monitoring meets emergency response.
 
-A personal management experiment combining expense tracking, journaling, activity logs, and lightweight insights.
+A mobile-first project exploring health metrics, motion sensing, emergency workflows and connected data.
 
-`HTML` `CSS` `JavaScript` `LocalStorage`
+`FLASK` `JAVASCRIPT` `PYTHON` `PWA`
 
-<a href="https://subhojitchb.github.io/LifeFlow/"><img src="https://img.shields.io/badge/Live-Demo-16A34A?style=flat-square&logo=githubpages&logoColor=white" /></a>
+<a href="https://healthguard-lite-2-1.vercel.app/">↗ EXPLORE PROJECT</a>
 
-### 🏋️ IronLog
-**Workout tracking & progress analytics**
+</td>
+<td bgcolor="#342B79" width="50%">
 
-A workout logger for recording exercises, sets, reps, training volume, and personal progress.
+<h3>💰 LIFEFLOW</h3>
 
-`HTML` `CSS` `JavaScript` `LocalStorage`
+A personal management experiment.
 
-<a href="https://subhojitchb.github.io/Iron-Log-Workout-Tracer-/"><img src="https://img.shields.io/badge/Live-Demo-16A34A?style=flat-square&logo=githubpages&logoColor=white" /></a>
+Expense tracking, journaling, activity logs and lightweight insights in one experience.
 
-### 💼 Job Tracker
-**A cleaner way to manage the job hunt**
+`HTML` `CSS` `JAVASCRIPT`
 
-A project exploring how to organise applications, monitor hiring stages, and keep track of opportunities.
+<a href="https://subhojitchb.github.io/LifeFlow/">↗ EXPLORE PROJECT</a>
 
-`HTML` `CSS` `JavaScript` `LocalStorage`
+</td>
+</tr>
+<tr>
+<td bgcolor="#1A285B">
 
----
+<h3>🏋️ IRONLOG</h3>
 
-## `the_toolbox`
+A workout tracking application built around training records, exercise management and progress.
 
-<div align="center">
+`JAVASCRIPT` `HTML` `CSS`
 
-**Languages**
+<a href="https://subhojitchb.github.io/Iron-Log-Workout-Tracer-/">↗ EXPLORE PROJECT</a>
 
-<img src="https://skillicons.dev/icons?i=python,c,js,dart" />
+</td>
+<td bgcolor="#202A65">
 
-<br/><br/>
+<h3>💼 JOB TRACKER</h3>
 
-**Web, App & Data**
+A simple application management concept for tracking opportunities, application stages and progress.
 
-<img src="https://skillicons.dev/icons?i=html,css,flutter,flask,supabase,postgres" />
+`JAVASCRIPT` `CRUD` `LOCAL STORAGE`
 
-<br/><br/>
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,arduino,linux" />
-
-</div>
-
-<sub>Tools shown reflect technologies used or explored across projects. Always learning, always adding to the toolbox.</sub>
-
----
-
-## `currently_exploring`
-
-- Building stronger full-stack fundamentals and more reliable database-backed applications.
-- Learning secure-by-design patterns, authentication, authorisation, and Row Level Security.
-- Exploring IoT, BLE communication, and the bridge between hardware and software.
-- Improving product design, motion, accessibility, and the details that make software feel finished.
-
----
-
-## `the_numbers`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=subhojitchb&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=subhojitchb&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" />
+</td>
+</tr>
+</table>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=subhojitchb&hide_border=true&background=0D1117&ring=60A5FA&fire=F59E0B&currStreakLabel=60A5FA&sideLabels=C9D1D9&dates=8B949E" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=subhojitchb&style=flat-square&color=2563EB&label=PROFILE+VIEWS" />
-
-</div>
-
----
-
-## `beyond_the_code`
-
-I'm interested in the entire journey of making a product work: identifying a real problem, understanding people, choosing the right tools, building carefully, and improving from feedback.
-
-I also enjoy collaborating, participating in college activities, exploring new ideas, and learning by doing.
-
-**Curiosity Labs** is part of that bigger journey: a space for curiosity, collaboration, and turning ideas into something tangible.
-
----
-
-## `lets_build`
-
-Got an interesting idea, a project worth collaborating on, or just want to talk tech? Find me here.
+## ✦ THE TECHNOLOGY CONSTELLATION
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/subhojitchb/"><img src="https://img.shields.io/badge/LinkedIn-Let%27s%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/subhojitchb"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<img src="https://skillicons.dev/icons?i=python,c,js,dart,html,css,flutter,flask,supabase,postgres,git,github,vercel,arduino,linux&perline=5&theme=dark" />
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td bgcolor="#17265B" width="50%">
+
+<h3>⚙️ BUILDING WITH</h3>
+
+- Web applications
+- Database-backed products
+- Progressive Web Apps
+- Mobile experiences
+- Authentication systems
+
+</td>
+<td bgcolor="#342B79" width="50%">
+
+<h3>🔭 EXPLORING NEXT</h3>
+
+- IoT ecosystems
+- Bluetooth Low Energy
+- Cybersecurity
+- Blockchain technology
+- AI-powered products
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## ✦ HOW I SEE THE BUILDING PROCESS
+
+<div align="center">
+
+<table>
+<tr>
+<td bgcolor="#202A65" align="center">
+<h2>01</h2>
+<b>IDEA</b>
+<br/>
+Find the problem.
+</td>
+<td bgcolor="#302A78" align="center">
+<h2>02</h2>
+<b>DESIGN</b>
+<br/>
+Shape the experience.
+</td>
+<td bgcolor="#41318B" align="center">
+<h2>03</h2>
+<b>BUILD</b>
+<br/>
+Make it functional.
+</td>
+<td bgcolor="#242F75" align="center">
+<h2>04</h2>
+<b>SHIP</b>
+<br/>
+Put it into the world.
+</td>
+</tr>
+</table>
+
+</div>
+
+<br/>
+
+## ✦ THE ACTIVITY MAP
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=subhojitchb&bg_color=0b1229&color=879bff&line=7057e8&point=bd9cff&area=true&hide_border=true&custom_title=THE%20CONTRIBUTION%20UNIVERSE" />
+
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=subhojitchb&show_icons=true&hide_border=true&bg_color=0b1229&title_color=9b8cff&icon_color=758cff&text_color=dce3ff" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=subhojitchb&layout=compact&hide_border=true&bg_color=0b1229&title_color=9b8cff&text_color=dce3ff" />
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td bgcolor="#17265B" width="65%">
+
+<h3>✦ BEYOND THE TERMINAL</h3>
+
+Technology is only one part of the journey.
+
+I'm interested in entrepreneurship, product thinking, creative problem-solving and building things with people who enjoy turning ambitious ideas into reality.
+
+Through **Curiosity Labs**, I want to explore that intersection even further.
+
+</td>
+<td bgcolor="#342B79" align="center">
+
+<h2>🚀</h2>
+
+<h3>CURIOUSITY → CREATION</h3>
+
+<sub>Think beyond the obvious.</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+## LET'S BUILD SOMETHING.
+
+Have an interesting idea? Let's connect.
+
+<a href="https://www.linkedin.com/in/subhojitchb/">
+<img src="https://img.shields.io/badge/LINKEDIN-4B65D9?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/subhojitchb">
+<img src="https://img.shields.io/badge/GITHUB-252B50?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 <br/><br/>
 
-### **Stay curious. Build boldly. Keep shipping.**
+**STAY CURIOUS. BUILD BOLDLY.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,55:111C35,100:080B16&height=120&section=footer" width="100%" />
-
-<sub>Made with curiosity by Subhojit Chakraborty.</sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5939B8,50:172C69,100:080F29&height=120&section=footer" />
 
 </div>
