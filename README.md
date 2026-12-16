@@ -1,81 +1,76 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:0EA5E9&height=220&section=header&text=SUBHOJIT%20CHAKRABORTY&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Building%20Ideas%20Into%20Working%20Software&descAlignY=58&descSize=18"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,45:111C35,100:2563EB&height=230&section=header&text=SUBHOJIT%20CHAKRABORTY&fontSize=42&fontColor=F8FAFC&fontAlignY=36&desc=PRODUCT%20BUILDER%20%E2%80%A2%20DEVELOPER%20%E2%80%A2%20CURIOUS%20BY%20DEFAULT&descAlignY=57&descSize=13&animation=fadeIn" width="100%" />
 
-<br>
+<br/>
 
-<a href="https://github.com/subhojitchb">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=750&lines=Building+Web+Applications;Developing+Mobile+Experiences;Engineering+IoT+Systems;Exploring+Cybersecurity;Working+With+Emerging+Technologies;Turning+Ideas+Into+Working+Products" />
-</a>
+<a href="https://www.linkedin.com/in/subhojitchb/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/subhojitchb"><img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-<br>
+<br/><br/>
 
-<p>
-  <a href="https://www.linkedin.com/in/subhojitchb/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/subhojitchb">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=60A5FA&center=true&vCenter=true&width=760&lines=I+turn+curiosity+into+working+software.;From+rough+ideas+to+deployed+products.;Exploring+IoT+%7C+Cybersecurity+%7C+Blockchain.;Build.+Break.+Learn.+Ship.+Repeat." alt="Typing introduction" />
 
 </div>
 
 ---
 
-## 👋 About Me
+## `whoami`
 
-I'm a developer focused on **building practical software products** rather than stopping at ideas.
+I'm **Subhojit**, a B.Tech student and aspiring product-focused software developer based in India.
 
-I enjoy taking a concept from **problem → design → implementation → deployment**, with projects spanning web applications, mobile development, IoT systems and security-oriented technology.
+I like working at the intersection of **software, connected systems, and useful ideas**. I enjoy taking a problem, shaping it into a product, building the experience, connecting the data layer, and getting it into the hands of real people.
 
-Currently exploring deeper into:
+I'm currently studying **IoT, Cybersecurity, and Blockchain Technology**, while sharpening my skills through hands-on projects.
 
-- Software Engineering
-- IoT & Connected Systems
-- Cybersecurity
-- Mobile Development
-- AI & Emerging Technologies
+```text
+ curiosity
+    ↓
+  explore
+    ↓
+  prototype
+    ↓
+  build → test → improve
+    ↓
+  ship something useful
+```
 
-> **Build it. Test it. Improve it. Ship it.**
+> I don't want to just collect technologies. I want to build things that give them a reason to exist.
 
 ---
 
-## ⚡ What I Build
+## `what_i_work_on`
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🌐 Web Applications
+### 🌐 Product & Web Development
 
-Interactive applications with clean interfaces, CRUD systems, dashboards, analytics and persistent data.
+Building responsive web apps, dashboards, CRUD workflows, authentication flows, and full-stack foundations.
 
 </td>
+<td width="50%" valign="top">
 
-<td width="50%">
+### 📱 Mobile & PWAs
 
-### 📱 Mobile Applications
-
-Flutter-based applications with a focus on practical workflows and real-world device integration.
+Exploring mobile-first experiences, installable web apps, device capabilities, and practical user workflows.
 
 </td>
 </tr>
-
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📡 IoT Systems
+### 📡 IoT & Connected Systems
 
-Exploring connected devices, wearable data, Bluetooth communication and real-time monitoring.
+Learning how devices communicate through sensors, Bluetooth Low Energy, and real-world data flows.
 
 </td>
+<td width="50%" valign="top">
 
-<td width="50%">
+### 🔐 Security-minded Engineering
 
-### 🛡️ Security
-
-Exploring cybersecurity concepts and building applications with security-conscious workflows.
+Interested in application security, access control, database policies, and building with safer defaults.
 
 </td>
 </tr>
@@ -83,148 +78,134 @@ Exploring cybersecurity concepts and building applications with security-conscio
 
 ---
 
-# 🚀 Featured Projects
+## `selected_builds`
 
-### 🏥 HealthGuard
+A few projects from the workshop. Some are live, some are evolving, and some are experiments that taught me something useful.
 
-**Automated Health Monitoring & Emergency Response**
+### 🧭 ClientFlow
+**A CRM foundation for teams and businesses**
 
-A mobile health-monitoring application exploring wearable/Bluetooth health data, real-time monitoring and single-tap emergency response.
+A multi-tenant CRM project focused on organisations, role-based access, client management, authentication, and a structured Supabase data layer.
 
-**Stack**
+`JavaScript` `Supabase` `PostgreSQL` `RLS` `PWA` `Vercel`
 
-`Flutter` `Dart` `Android` `BLE` `IoT`
+<a href="https://clientflowing.vercel.app/"><img src="https://img.shields.io/badge/Explore-ClientFlow-2563EB?style=flat-square&logo=vercel&logoColor=white" /></a>
 
-> 🚧 Currently under active development.
+### 🩺 HealthGuard Lite
+**Health monitoring & emergency response**
 
----
+A mobile-first health monitoring project exploring camera-based pulse estimation, motion-based step tracking, emergency workflows, and backend-connected data.
+
+`HTML` `CSS` `JavaScript` `Python` `Flask` `PostgreSQL` `PWA`
+
+<a href="https://healthguard-lite-2-1.vercel.app/"><img src="https://img.shields.io/badge/Explore-HealthGuard-0D9488?style=flat-square&logo=vercel&logoColor=white" /></a>
 
 ### 💰 LifeFlow
+**Personal finance & routine intelligence**
 
-**Personal Finance & Routine Intelligence**
-
-A personal management platform combining expense tracking, daily journaling, activity logging and rule-based routine analysis.
-
-**Stack**
+A personal management experiment combining expense tracking, journaling, activity logs, and lightweight insights.
 
 `HTML` `CSS` `JavaScript` `LocalStorage`
 
-🔗 **[Live Demo](https://subhojitchb.github.io/LifeFlow/)**
-
----
+<a href="https://subhojitchb.github.io/LifeFlow/"><img src="https://img.shields.io/badge/Live-Demo-16A34A?style=flat-square&logo=githubpages&logoColor=white" /></a>
 
 ### 🏋️ IronLog
+**Workout tracking & progress analytics**
 
-**Workout Tracking & Analytics**
-
-A fitness tracking application for managing workouts, exercises, sets, reps, volume and personal progress.
-
-**Stack**
+A workout logger for recording exercises, sets, reps, training volume, and personal progress.
 
 `HTML` `CSS` `JavaScript` `LocalStorage`
 
-🔗 **[Live Demo](https://subhojitchb.github.io/Iron-Log-Workout-Tracer-/)**
-
----
+<a href="https://subhojitchb.github.io/Iron-Log-Workout-Tracer-/"><img src="https://img.shields.io/badge/Live-Demo-16A34A?style=flat-square&logo=githubpages&logoColor=white" /></a>
 
 ### 💼 Job Tracker
+**A cleaner way to manage the job hunt**
 
-**Job & Internship Application Management**
-
-A web application for organizing applications, tracking hiring stages, searching opportunities and managing application records.
-
-**Stack**
+A project exploring how to organise applications, monitor hiring stages, and keep track of opportunities.
 
 `HTML` `CSS` `JavaScript` `LocalStorage`
 
 ---
 
-# 🧰 Technology
+## `the_toolbox`
 
 <div align="center">
 
-### Languages
+**Languages**
 
 <img src="https://skillicons.dev/icons?i=python,c,js,dart" />
 
-### Development
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,flutter,android,git,github,vscode" />
+**Web, App & Data**
 
-### Exploring
+<img src="https://skillicons.dev/icons?i=html,css,flutter,flask,supabase,postgres" />
 
-<img src="https://skillicons.dev/icons?i=arduino,linux" />
+<br/><br/>
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,arduino,linux" />
+
+</div>
+
+<sub>Tools shown reflect technologies used or explored across projects. Always learning, always adding to the toolbox.</sub>
+
+---
+
+## `currently_exploring`
+
+- Building stronger full-stack fundamentals and more reliable database-backed applications.
+- Learning secure-by-design patterns, authentication, authorisation, and Row Level Security.
+- Exploring IoT, BLE communication, and the bridge between hardware and software.
+- Improving product design, motion, accessibility, and the details that make software feel finished.
+
+---
+
+## `the_numbers`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=subhojitchb&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=subhojitchb&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=subhojitchb&hide_border=true&background=0D1117&ring=60A5FA&fire=F59E0B&currStreakLabel=60A5FA&sideLabels=C9D1D9&dates=8B949E" />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=subhojitchb&style=flat-square&color=2563EB&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-# 🔭 Currently Building
+## `beyond_the_code`
 
-<div align="center">
+I'm interested in the entire journey of making a product work: identifying a real problem, understanding people, choosing the right tools, building carefully, and improving from feedback.
 
-| Project | Focus | Status |
-|---|---|---|
-| 🏥 **HealthGuard** | Mobile • BLE • IoT | 🚧 Building |
-| 💰 **LifeFlow** | Web • Analytics • Automation | 🟢 Live |
-| 🏋️ **IronLog** | Web • CRUD • Analytics | 🟢 Live |
+I also enjoy collaborating, participating in college activities, exploring new ideas, and learning by doing.
 
-</div>
+**Curiosity Labs** is part of that bigger journey: a space for curiosity, collaboration, and turning ideas into something tangible.
 
 ---
 
-# 📊 GitHub Activity
+## `lets_build`
+
+Got an interesting idea, a project worth collaborating on, or just want to talk tech? Find me here.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=subhojitchb&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"/>
+<a href="https://www.linkedin.com/in/subhojitchb/"><img src="https://img.shields.io/badge/LinkedIn-Let%27s%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/subhojitchb"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=subhojitchb&layout=compact&theme=transparent&hide_border=true"/>
+<br/><br/>
 
-</div>
+### **Stay curious. Build boldly. Keep shipping.**
 
-<br>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,55:111C35,100:080B16&height=120&section=footer" width="100%" />
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=subhojitchb&theme=transparent&hide_border=true"/>
-
-</div>
-
----
-
-# 📈 Development Philosophy
-
-<div align="center">
-
-### **Don't just learn technology. Build with it.**
-
-<br>
-
-**Ideas → Experiments → Projects → Products**
-
-</div>
-
----
-
-# 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/subhojitchb/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/subhojitchb">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E3A5F,100:0F172A&height=120&section=footer"/>
+<sub>Made with curiosity by Subhojit Chakraborty.</sub>
 
 </div>
